@@ -154,7 +154,7 @@ core_values:
 <table>
   <tr>
     <td width="52%" valign="top">
-      <h4>📜 Verified Certifications (<a href="https://www.credly.com/users/nguyen-tan-phat.37e2d608">Credly</a> &amp; Coursera)</h4>
+      <h4>📜 Verified Certifications (<a href="https://www.credly.com/users/le-t-n-phat.44075f54">Credly</a> &amp; Coursera)</h4>
      <ul>
         <li>✅ <b>Networking Basics</b> — <i>Cisco (06/2026)</i></li>
         <li>✅ <b>Introduction to Cybersecurity</b> — <i>Cisco (09/2026)</i></li>
