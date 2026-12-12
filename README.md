@@ -105,7 +105,7 @@ core_values:
         <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white&labelColor=0B1318" alt="Tshark" />
         <img src="https://img.shields.io/badge/Volatility_3-38BDF8?style=flat-square&logo=linux&logoColor=white&labelColor=0B1318" alt="Volatility 3" />
         <img src="https://img.shields.io/badge/Nmap_Recon-14B8A6?style=flat-square&logo=security&logoColor=white&labelColor=0B1318" alt="Nmap" />
-        <img src="https://img.shields.io/badge/"Autopsy_ExifTool"-0A66C2?style=flat-square&logo=kali linux&logoColor=white&labelColor=0B1318" alt="Autopsy & ExifTool" />
+        <img src="https://img.shields.io/badge/Autopsy_ExifTool-0A66C2?style=flat-square&logo=kali linux&logoColor=white&labelColor=0B1318" alt="Autopsy & ExifTool" />
       </p>
     </td>
     <td width="50%" valign="top">
